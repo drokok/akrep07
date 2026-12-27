@@ -9,7 +9,7 @@ Program dosyasının ve komutların adı `drokok07`, kod dosyalarının uzantıs
 
 > **Araştırma sürümüdür.** Bağımsız güvenlik denetiminden geçmemiştir. Gerçek sırları, hasta verilerini veya önemli sistemleri korumak için kullanmayın.
 >
-> **Research release.** Not independently audited. Do not use it to protect real secrets or critical systems.
+> **Research release.** Not independently audited. Do not use it to protect real secrets, patient data or critical systems.
 
 [Türkçe](#türkçe) · [English](#english)
 
