@@ -134,7 +134,7 @@ Hatanın bedelinin ağır olduğu yerlerde "denedik, çalıştı" yetmez. Matema
 3. Paketi bir klasöre çıkarıp **AkrepStudyosu.exe** dosyasına çift tıklayın.
 4. **5. Kılavuz & 9 Ders** bölümünden Ders 1'i yükleyin ve **Kanıtla** deyin.
 
-Program `VCRUNTIME140.dll` veya `MSVCP140.dll` bulunamadı derse Microsoft'un [Visual C++ x64 paketini](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) kurun. Çoğu bilgisayarda zaten vardır.
+Program `VCRUNTIME140.dll` veya `MSVCP140.dll` bulunamadı derse Microsoft'un [Visual C++ x64 paketini](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) kurun. Yeni kurulmuş Windows'ta bulunmayabilir.
 
 **Kanıtla & Çalıştır** için bilgisayarda Rust da kurulu olmalıdır. Program imzasız ve yeni olduğu için Windows uyarı gösterebilir veya onu engelleyebilir. Özet uyuşmuyorsa çalıştırmayın, korumayı kapatmayın.
 
@@ -258,7 +258,7 @@ Where mistakes are costly, "we tried it and it worked" is not enough. Mathematic
 
 ### Download
 
-Get the Windows package from **Releases** and compare its SHA-256 hash. Extract it and double-click **AkrepStudyosu.exe**. If `VCRUNTIME140.dll` or `MSVCP140.dll` is reported missing, install Microsoft's [Visual C++ x64 package](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist); most computers already have it.
+Get the Windows package from **Releases** and compare its SHA-256 hash. Extract it and double-click **AkrepStudyosu.exe**. If `VCRUNTIME140.dll` or `MSVCP140.dll` is reported missing, install Microsoft's [Visual C++ x64 package](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist); a freshly installed Windows may not have it.
 
 **Prove & Run** also needs Rust. The program is new and unsigned, so Windows may show a warning or block it. If the hash is different, do not run it. Do not turn the protection off.
 
