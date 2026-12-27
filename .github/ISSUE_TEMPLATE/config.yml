@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Güvenlik veya kanıt hatası / Security or proof bug
+    url: https://github.com/drokok/akrep07/security/advisories/new
+    about: Bunları herkese açık yazmayın. Please do not report these in public.

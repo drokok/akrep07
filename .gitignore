@@ -1,0 +1,6 @@
+# Program dosyaları depoya değil, Releases bölümüne konur.
+*.zip
+*.exe
+*.dll
+*.msix
+*.sk
