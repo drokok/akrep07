@@ -285,15 +285,15 @@ Akrep Stüdyosu'ndaki **Yörük AI** seçeneği, hataları kendi bilgisayarını
 
 *The optional **Yörük AI** switch asks a language model on your own computer to explain errors in Turkish. It was designed for the BİLGE models by TÜBİTAK BİLGEM. It is off by default, is not needed for proofs and never affects their result. The model is not included; install it yourself from [bilge.gov.tr](https://bilge.gov.tr) under its own terms. The explanations are written by an AI system, not a person. They can be wrong, incomplete or outdated and do not replace expert advice. TÜBİTAK and TÜBİTAK BİLGEM have not approved, sponsored or tested this project.*
 
-## Geliştirici / Developer
+## Proje sahibi / Project owner
 
 <img src="gorseller/gelistirici.png" width="160" alt="Dr. Okan Uğurlu, ameliyathanede">
 
 **Dr. Okan Uğurlu**, Çocuk Kalp ve Damar Cerrahisi Uzmanı (GitHub: `drokok`)
 
-Akrep 07 yapay zekâ araçlarının yardımıyla geliştirildi. Kişisel bir araştırma projesidir; tıbbi cihaz veya tıbbi yazılım değildir.
+Akrep 07'nin fikri ve yönü ona aittir; kodu, onun yönlendirmesiyle yapay zekâ araçları yazdı. Kişisel bir araştırma projesidir; tıbbi cihaz veya tıbbi yazılım değildir.
 
-*Okan Uğurlu, MD, specialist in pediatric cardiovascular surgery. Akrep 07 was developed with the help of AI tools. It is a personal research project, not a medical device or medical software.*
+*Idea and direction: Okan Uğurlu, MD, specialist in pediatric cardiovascular surgery. The code of Akrep 07 was written by AI tools under this direction. It is a personal research project, not a medical device or medical software.*
 
 ## Güvenlik bildirimi / Security reports
 
