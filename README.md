@@ -289,7 +289,7 @@ Akrep Stüdyosu'ndaki **Yörük AI** seçeneği, hataları kendi bilgisayarını
 
 <img src="gorseller/gelistirici.png" width="160" alt="Dr. Okan Uğurlu, ameliyathanede">
 
-**Dr. Okan Uğurlu**, Çocuk Kalp ve Damar Cerrahisi Uzmanı (GitHub: `drokok`)
+**Dr. Okan Uğurlu**, Çocuk Kalp ve Damar Cerrahisi Uzmanı (GitHub: `drokok`, ORCID: [0000-0002-3142-1743](https://orcid.org/0000-0002-3142-1743))
 
 Akrep 07'nin fikri ve yönü ona aittir; kodu, onun yönlendirmesiyle yapay zekâ araçları yazdı. Kişisel bir araştırma projesidir; tıbbi cihaz veya tıbbi yazılım değildir.
 
