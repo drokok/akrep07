@@ -6,7 +6,7 @@
 
 ## 1. Kurulum
 
-1. **Releases** bölümünden paketi indirin.
+1. Program paketi herkese açık indirmeye sunulmaz. Erişim talebi için [README'deki iletişim bilgilerini](README.md) kullanın; paket proje sahibinin onayıyla paylaşılır.
 2. Dosyaya sağ tıklayıp **Tümünü ayıkla** deyin. Program sıkıştırılmış dosyanın içinden çalışmaz.
 3. **AkrepStudyosu.exe** dosyasına çift tıklayın.
 
