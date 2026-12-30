@@ -43,8 +43,8 @@ Bugün kodun büyük bölümünü yapay zekâ araçları yazabiliyor. Kod hızla
 
 Üç şeyi tek yerde birleştirir:
 
-1. **Rust** çıktısı ile bellek güvenliği.
-2. **SPARK Ada** çıktısı ile ikinci ve ayrı bir kanıt yolu.
+1. Bellek güvenliğini destekleyen kod çıktısı.
+2. Kod için ikinci bir doğrulama yolu sunar.
 3. **Kuantuma dayanıklı şifreleme** için hazır, kanıtlı yapı taşları.
 
 ### Neye faydası olur?
@@ -70,7 +70,7 @@ Bugün kodun büyük bölümünü yapay zekâ araçları yazabiliyor. Kod hızla
 - Programlama, mantık ve kanıt öğretimi
 - Yapay zekânın yazdığı bir fonksiyonu kanıtlatarak denetleme
 
-Üretilen Rust kodunu daha büyük bir Rust projesinin çekirdeği olarak kullanabilirsiniz.
+Üretilen kodu uyumlu daha büyük bir projenin çekirdeği olarak kullanabilirsiniz.
 
 **Uygun olmayan işler**
 
@@ -96,7 +96,7 @@ Hatanın bedelinin ağır olduğu yerlerde "denedik, çalıştı" yetmez. Matema
 ### Kimler için?
 
 - Kanıtlı programlamayı Türkçe öğrenmek isteyenler
-- Rust veya SPARK Ada kullanan geliştiriciler
+- Doğrulanabilir kodla çalışan geliştiriciler
 - Şifreleme ve güvenlik üzerine çalışanlar
 - Öğrenciler ve öğretmenler
 - Yapay zekâ ile kod yazıp sonucu denetlemek isteyenler
@@ -107,15 +107,15 @@ Hatanın bedelinin ağır olduğu yerlerde "denedik, çalıştı" yetmez. Matema
 2. Kodu siz veya bir yapay zekâ yazar.
 3. **Kanıtla** dersiniz.
 4. Kanıt geçmezse hangi satırın, hangi sayılarla bozulduğunu görürsünüz. Düzeltip yeniden denersiniz.
-5. Kanıt geçerse Rust veya SPARK Ada kodunu alırsınız.
+5. Kanıt geçerse kod çıktısını alırsınız.
 
 ### Öne çıkanlar
 
 - **Kanıtlanmayan kod üretilmez.** Taşma, dizi sınırı ve yazdığınız sözler derlemeden önce denetlenir.
 - **Sırlar için kurallar.** `gizli` işaretli veriyle dallanma, bölme, dizi sırası ve yazdırma yapılamaz.
-- **İki kanıt yolu.** Kod önce Z3 ile kanıtlanır. İsterseniz aynı kaynaktan SPARK Ada kodu da üretilir; bunu kendi GNATprove aracınızla ayrıca kanıtlayabilirsiniz. Hazır PQC işlevlerini kullanan programlardan Ada kodu üretilmez.
-- **Çıktı açıktır.** Üretilen Rust ve Ada kodunu ve kanıt sorgularını okuyabilir, kendi araçlarınızla inceleyebilirsiniz.
-- **Kuantuma dayanıklı şifreleme.** ML-KEM-768 ve ML-DSA-65 bu dille yazılmıştır.
+- **Doğrulama seçenekleri.** Kod farklı yollarla incelenebilir. Bazı hazır şifreleme işlevlerinde belirli çıktı seçenekleri kullanılamaz.
+- **Çıktı çeşitleri.** Üretilen kodu ve kanıt sorgularını okuyabilir, kendi araçlarınızla inceleyebilirsiniz.
+- **Kuantuma dayanıklı şifreleme.** Bu alan için hazır işlevler sunar.
 - **Türkçe ve İngilizce.** Hem dilin kelimeleri hem Akrep Stüdyosu iki dillidir; tek düğmeyle geçilir.
 
 ### Neyi garanti etmez?
@@ -172,8 +172,8 @@ AI tools now write a lot of code, quickly. Being sure that the code is right has
 
 It brings three things together:
 
-1. Memory safety through **Rust** output.
-2. A second, separate proof path through **SPARK Ada** output.
+1. Code output that supports memory safety.
+2. A second verification path for the code.
 3. Proved building blocks for **post-quantum cryptography**.
 
 ### What it helps with
@@ -199,7 +199,7 @@ It brings three things together:
 - Teaching programming, logic and proof
 - Checking a function written by an AI tool
 
-The generated Rust code can serve as the core of a larger Rust project.
+The generated code can serve as the core of a larger compatible project.
 
 **Not a good fit**
 
@@ -225,7 +225,7 @@ Where mistakes are costly, "we tried it and it worked" is not enough. Mathematic
 ### Who it is for
 
 - People who want to learn proved programming, in Turkish or English
-- Rust and SPARK Ada developers
+- Developers working with verifiable code
 - People working on cryptography and security
 - Students and teachers
 - Anyone who writes code with AI and wants to check the result
@@ -236,15 +236,15 @@ Where mistakes are costly, "we tried it and it worked" is not enough. Mathematic
 2. You, or an AI tool, write the code.
 3. You press **Prove**.
 4. If the proof fails, you see which line breaks and with which values. Fix it and try again.
-5. If it passes, you get Rust or SPARK Ada code.
+5. If the proof passes, you get the generated code.
 
 ### Highlights
 
 - **No proof, no code.** Overflow, array bounds and your own contracts are checked before code generation.
 - **Rules for secrets.** `secret` values cannot be used in branches, division, array indices or output.
-- **Two proof paths.** Code is first proved with Z3. The same source can also yield SPARK Ada code, which you can prove again with your own GNATprove. Programs that use the built-in PQC functions do not yield Ada code.
-- **Open output.** You can read the generated Rust and Ada code and the proof queries, and check them with your own tools.
-- **Post-quantum cryptography.** ML-KEM-768 and ML-DSA-65 are written in the language.
+- **Verification options.** Code can be examined in different ways. Some output options are unavailable for certain built-in cryptographic functions.
+- **Open output.** You can read the generated code and proof queries and check them with your own tools.
+- **Post-quantum cryptography.** Built-in functions are available for this area.
 - **Turkish and English.** Both the keywords and Akrep Studio come in two languages; one button switches.
 
 ### What it does not guarantee
