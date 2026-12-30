@@ -6,7 +6,7 @@
 
 ## 1. Install
 
-1. Download the package from **Releases**.
+1. The program package is not available for public download. To request access, use the [contact details in the README](README.md); the package is shared with the project owner's approval.
 2. Right-click the file and choose **Extract All**. The program does not run from inside the zip file.
 3. Double-click **AkrepStudyosu.exe**.
 
