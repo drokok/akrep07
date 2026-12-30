@@ -19,21 +19,13 @@ Program dosyasının ve komutların adı `drokok07`, kod dosyalarının uzantıs
 
 ### Ne yapar?
 
-Akrep 07'de bir fonksiyonun neye söz verdiğini yazarsınız. Derleyici bu sözün bütün girdiler için tutulduğunu kanıtlamaya çalışır. Kanıtlayamazsa program üretmez ve sorunu gösteren bir örnek verir.
+Akrep 07, yazılıma duyulan güveni program çalışmadan önce güçlendirmeyi amaçlar. Yalnızca denenmiş örneklerle yetinmek yerine, kod için belirtilen sözlerin mümkün olan girdilerde tutulup tutulmadığını kanıtlamaya çalışır.
 
-```
-sabit UST_SINIR: u32 = 1_000_000;
+İnsan veya yapay zekâ tarafından yazılan kod için ikinci bir doğrulama yolu sunar. Olası hesaplama ve sınır hatalarının erken fark edilmesine yardımcı olur; bir sorun bulunduğunda anlaşılmasını sağlayan bir örnek gösterebilir.
 
-fonk guvenli_toplam_ve_iki_kat(a: u32, b: u32) -> u32
-    gerektirir a <= UST_SINIR ve b <= UST_SINIR
-    sağlar sonuç == (a + b) * 2
-{
-    değer toplam: u32 = a + b;
-    döndür toplam * 2;
-}
-```
+Güvenlik ve şifreleme odaklı küçük parçaların geliştirilmesini, eğitim ve araştırmayı destekler. Türkçe ve İngilizce anahtar kelimelerle yazılabilir ve Akrep Stüdyosu ile kullanılabilir.
 
-`gerektirir` satırını silerseniz program derlenmez, çünkü toplam artık taşabilir.
+Doğrulama, ifade edilen koşullarla sınırlıdır. Bu araştırma sürümü bağımsız güvenlik denetiminin yerini almaz.
 
 ### Amacı ne?
 
