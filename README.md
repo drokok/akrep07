@@ -294,6 +294,6 @@ Güvenlik veya kanıt hatalarını herkese açık "issue" olarak yazmayın. Depo
 
 ## Lisans / License
 
-Herkes ücretsiz kullanabilir. Ürettiğiniz Rust ve Ada kodunu kendi programlarınızda dağıtabilir ve satabilirsiniz. Kaynak kod dahil değildir, ad ve logo hakları geliştiricide kalır: [kullanım koşulları](KULLANIM-KOSULLARI.md), [gizlilik](GIZLILIK.md), [üçüncü taraf bileşenler](THIRD_PARTY.md)
+Akrep 07'nin kullanımı geliştiricinin iznine bağlıdır. Kullanım ve ücret hakkında bilgi almak için geliştiriciyle iletişime geçin. Üretilen Rust ve Ada kodlarının kullanım koşulları için geliştiriciyle iletişime geçin. Kaynak kod dahil değildir, ad ve logo hakları geliştiricide kalır: [kullanım koşulları](KULLANIM-KOSULLARI.md), [gizlilik](GIZLILIK.md), [üçüncü taraf bileşenler](THIRD_PARTY.md)
 
 *Free for everyone to use. You may distribute and sell the generated Rust and Ada code in your own programs. The source is not included; name and logo rights stay with the developer: [terms of use](KULLANIM-KOSULLARI.md#akrep-07-terms-of-use), [privacy](GIZLILIK.md#english), [third-party components](THIRD_PARTY.md)*
